@@ -2,7 +2,7 @@ terraform {
 
   backend "s3" {
     bucket         = "fphn-terraform-state" # REPLACE WITH YOUR BUCKET NAME
-    key            = "webApp/import-bootstrap/terraform.tfstate"
+    key            = "backend/import-bootstrap/terraform.tfstate"
     region         = "us-east-1"
     dynamodb_table = "terraform-state-locking"
     encrypt        = true
