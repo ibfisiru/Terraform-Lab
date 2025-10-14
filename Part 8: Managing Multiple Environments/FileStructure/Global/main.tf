@@ -1,6 +1,5 @@
-# Create a GLOBAL directory and define the include the items that will be used across
-# BOTH environments. In this case, DNS
-
+# Create a GLOBAL directory and define the include the items that will be used across BOTH environments. In this case, DNS
+# Make sure to go into this directory (global) and run 'terraform init' and 'terraform apply'
 
 terraform {
   backend "s3" {
