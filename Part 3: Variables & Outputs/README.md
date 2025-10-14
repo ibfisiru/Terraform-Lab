@@ -1,0 +1,57 @@
+## Part 3: Variables & Outputs:
+    ○ Variables you to prevent hard-coding things to make code more flexible
+		○ Variable Primitive Types:
+			  § String
+			  § Number
+			  § Boolean
+		○ Variable Complex Types:
+			§ List (<TYPE>)
+			§ set (<TYPE>)
+			§ Map  (<TYPE>)
+			§ Object({<AFTER NAME >= <TYPE>, …})
+			§ Tuple ([<TYPE>, ..])
+		
+	  ○ When Using Sensitive Data In Variables (For example, you might be passing in a database password)
+		  § Make sure to set 'sensitive = true' when DEFINING the variables
+
+## Variable Best Practice:
+			§ Declare the variables in a separate file named:
+				□ Variables.tf 
+				□ This can also be done in the .tf file but its best to separate them out for clarify
+			
+      § Set the variable VALUES in another file with the:
+				□  .tfvars extension
+			
+
+## Types Of Variables:
+		1) Input Variables:
+			§ These are like input parameters for functions in any other coding language. They are referenced using: 
+				  var.<Name_of_Variable>
+			
+			§ Example (To Declare an Input Variable):
+				variable "instance_type" {
+					Description: "ec2 instances type"
+					Type: string
+					default: "t2.micro"
+					}
+					- This will be used to deploy EC2 instances 
+			
+		2) Local Variables:
+			§ These variables are scoped to the related project
+			§ CANNOT be called passed in at runtime
+			§ Referenced using:
+				local.<Local_variable_Name>
+			§ Example (To Declare a local variable):
+				locals {
+					service_name = "My Service"
+					Owner = "Admin-Tester"
+					} 
+					
+					
+		3) Output variables:
+			§ In an analogy to functions, these are the return value
+			§ Allow you to take multiple terraform configs and group them together
+				□ For example, you take the output of the terraform apply command and return an instance IP address so that a different portion of the terraform config can use it as input and apply it elsewhere
+			§ To Declare:
+				Output "instance_ip_addr" {
+					value = webinstance1.instance.public_ip
