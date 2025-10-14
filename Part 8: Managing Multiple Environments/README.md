@@ -25,10 +25,10 @@
 				□ Multiple terraform apply commands are required. You need to do this in each subdirectory to apply deployments or changes
 				□ More code duplications
 
-				- Note On File Structure Usage:
-		○ As your environment grows and gets more complex. Best practice is to break the environments down even further based on domain. So you would have for example:
+## Note On File Structure Usage:
+	○ As your environment grows and gets more complex. Best practice is to break the environments down even further based on domain. So you would have for example:
 			§ Moduledirectory
 				□ DevEnvironmentDirectory
 					® devComputeDirectory
 					® devNetworkingDirectory
-Each of the domain directories would have the .tf and .tfvars file for that domain
+			§ Each of the domain directories would have the .tf and .tfvars file for that domain
