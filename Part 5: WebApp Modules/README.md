@@ -44,7 +44,7 @@
 
 
 ## Turning The Web App From Part 3 Into Modules
-	1) Break Down The 'WebAppVariables.tf' file into multiple files based on domain. The domain files will be for:
+	1) Create A Directory Named 'WebAppModule' & break down The 'WebAppVariables.tf' file from step 3, into multiple files based on domain. The domain files will be for:
 		A) Compute
 		B) Database
 		C) Networking
@@ -52,4 +52,4 @@
 		E) Storage
 		F) Variables
 		G) Main.tf (To the required AWS provider definition)
-	2) Update The 'WebAppVariables.tf' file To Allow For Multiple Deployments Of The Web App
+	2) Create another directory named "DeployWebAppModule' and update the 'WebAppVariables.tf' file from step 3 To allow for multiple deployments of the web app
