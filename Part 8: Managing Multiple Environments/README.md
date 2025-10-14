@@ -15,7 +15,7 @@
 
 
 ## Setting Up Workspaces Option:
-	A)  Create a 'workspaces' directory that contains the main.tf file.
+	A)  Create a 'workspaces' directory that contains the webApp.tf file.
 		§ Similar to the step used in section 7 where a separate directory contains the main.tf file that will actually run the modules
 		§ This file includes a new LOCAL variable so you can name the environment
 		§ The local variable is referenced within the INPUTS section
