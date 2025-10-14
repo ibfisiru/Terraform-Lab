@@ -41,3 +41,15 @@
 		4) Provides Useful default values:
 			§ This way if uses (developers) don’t know what values to use, the default values work fine
     5) Returns outputs to make further integrations possible
+
+
+## Turning The Web App From Part 3 Into Modules
+	1) Break Down The 'WebAppVariables.tf' file into multiple files based on domain. The domain files will be for:
+		A) Compute
+		B) Database
+		C) Networking
+		D) Outputs
+		E) Storage
+		F) Variables
+		G) Main.tf (To the required AWS provider definition)
+	2) Update The 'WebAppVariables.tf' file To Allow For Multiple Deployments Of The Web App
