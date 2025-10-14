@@ -66,7 +66,12 @@
 
 
 ## NOTE:
-	Since the DB username and password are sensitive, you have the option of passing those values in at run time. In this example, they are defined in the code. To input them at run time, use the following syntax:
-			
+	Since the DB username and password are sensitive, you have the option of passing those values in at run time (which is done in this example. db_pass is NOT defined in the terraform.tfvars file so you will be prompted to enter it when running the 'terraform apply' command. In this example, they are defined in the code. To input them at run time, use the following syntax:
 		Terraform apply -var="db_user=<UserName" -var="db_pass=<DBPassword> 
+
+
+	If you have multiple .tfvars files, it will first use the one named 'terraform.tfvars'		
+		* To Use a second (Or Another '.tfvars' file, you need to explicitly says so when running the terraform apply command. Syntax is:
+			Terraform apply -var-file=</Path_To_Second_tfvars_File>
+
 
