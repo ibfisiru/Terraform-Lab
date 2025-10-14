@@ -1,4 +1,4 @@
-## Part 2: Remote Backend Setup
+## Part 2: Remote Backend Setup & Phase 1 of Web App Deployment
   	The terraform state file is:
       - Terraforms representation of the world
 		  - It contains info on ALL resources or data objects that were deployed using terraform 
