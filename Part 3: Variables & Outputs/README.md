@@ -55,3 +55,18 @@
 			§ To Declare:
 				Output "instance_ip_addr" {
 					value = webinstance1.instance.public_ip
+
+
+
+## Adding Variables To The Web App From Part 2:
+	A) Create a 'variables.tf' file that defines the variables for the EC2 and DB instances. Make sure that for the DB pass section, 'sensitive =true' is set
+	B) Create a second file named 'terraform.tfvars', that hold the VALUES of the variables defined in the 'variables.tf'. You can have multiple .tfvars files that contain VALUES of variables.
+	C) Create the 'WebApp.tf' file that will actually create the instances. It will call the variables and their values from the files created in steps A and B:
+	D) Create an output file that will display the Web and DB instance IPs after they are created:
+
+
+## NOTE:
+	Since the DB username and password are sensitive, you have the option of passing those values in at run time. In this example, they are defined in the code. To input them at run time, use the following syntax:
+			
+		Terraform apply -var="db_user=<UserName" -var="db_pass=<DBPassword> 
+
